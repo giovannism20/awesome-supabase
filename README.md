@@ -79,7 +79,7 @@ Supabase is an open source alternative to firebase helping in the process of dev
 - [Supabase view bypasses RLS? Fix it with security_invoker](https://getshipready.github.io/guides/supabase-view-bypasses-rls.html) - Postgres views run as their owner by default, so a view can return rows your RLS policies block; one query to find them and the `security_invoker = true` fix.
 - [Supabase legacy anon and service_role keys retirement: safe migration](https://getshipready.github.io/guides/supabase-legacy-api-keys-migration.html) - How to tell whether an app still uses the eyJ legacy keys, the swap to publishable/secret keys, and the mistake that puts the secret key in the frontend bundle.
 - [Edge function returns 401 "Invalid JWT" after switching to the new API keys](https://getshipready.github.io/guides/supabase-edge-function-invalid-jwt-new-keys.html) - Why edge functions reject sb_publishable/sb_secret keys and the fix that doesn't make the function public.
-- [Self-hosted Supabase architecture diagram](https://app.iceshore.ai/en/design/d97716afd581f0a0cc7.69639491/) - Unofficial interactive map of the 11 services in the self-hosted `docker/docker-compose.yml` (November 2026), with 14 use cases such as subscribing to table changes.
+- [Self-hosted Supabase architecture diagram](https://app.iceshore.ai/en/design/d97716afd581f0a0cc7.69639491/) - Unofficial interactive map of the services in the self-hosted `docker/docker-compose.yml`, with use cases such as subscribing to table changes.
 
 ## Tools and Extensions
 - [GuardLayer](https://www.guardlayer.io) - Free static security scanner for Next.js + Supabase apps; flags exposed keys, missing/disabled RLS, over-permissive policies, and unprotected routes on every push, with the exact fix.
