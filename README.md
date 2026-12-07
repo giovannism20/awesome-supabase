@@ -131,5 +131,6 @@ Supabase is an open source alternative to firebase helping in the process of dev
 - [RattleCheck](https://github.com/chaseakub/rattlecheck) - Checks local Supabase migrations for grants that expose private columns on public tables. Run `npx rattlecheck@latest` from the repo root, without database credentials.
 
 - [Billing Watchdog](https://github.com/mariostosic0806/billing-watchdog) - Zero-credential CLI, MIT GitHub Action (`uses: mariostosic0806/billing-watchdog@v2.4.2`), native Claude Code plugin (`/billing-watchdog:audit`), and offline browser linter ([live portal](https://mariostosic0806.github.io/billing-watchdog/)) for Stripe + Supabase billing and RLS migrations: flags `FOR SELECT USING (true)` policies on billing tables, `SECURITY DEFINER` RPCs callable by `PUBLIC`, partial `stripe_event_id` unique indexes that break `ON CONFLICT`, and parallel `streamText` `onFinish` credit races (MIT).
+- [LogBrew](https://docs.logbrew.co/guides/supabase) - Error monitoring and log management for Supabase projects. An OpenTelemetry log drain sends Postgres, Auth, Storage, and Edge Functions logs, and the JavaScript SDK captures errors from Edge Function code. Hosted, with a generous free tier.
 
 ###### If you want to add you project here, please create a [pull request](https://github.com/GiovanniSM20/awesome-supabase/compare) for it
