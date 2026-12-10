@@ -134,6 +134,7 @@ Supabase is an open source alternative to firebase helping in the process of dev
 - [LogBrew](https://docs.logbrew.co/guides/supabase) - Error monitoring and log management for Supabase projects. An OpenTelemetry log drain sends Postgres, Auth, Storage, and Edge Functions logs, and the JavaScript SDK captures errors from Edge Function code. Hosted, with a generous free tier.
 - [LockBefore](https://app.lockbefore.com/) - Paste a public GitHub URL to see leaked keys, a service-role key in client code, and Supabase RLS issues, with fix prompts. No install, no email.
 - [VibePreflight](https://github.com/dvqn-neyugn/vibepreflight) - Zero-dependency local CLI (`npx vibepreflight-cli scan .`), VS Code extension, and 100% client-side [browser scanner](https://vibepreflight-c5i.pages.dev/) for Supabase + Next.js apps: catches tables missing/disabling RLS across multi-file migrations, `USING (true)` policies, `GRANT ALL TO anon`, unpinned `SECURITY DEFINER` functions, `NEXT_PUBLIC_` secret leaks, and wildcard CORS (MIT core).
+- [Mailtrap](https://docs.mailtrap.io/integrations/guides/supabase/transactional-emails) - Email API and SMTP for transactional and bulk email. A native integration fills in custom SMTP for Supabase Auth emails (confirmations, magic links, password resets), so you're no longer on Supabase's default email rate limit.
 
 
 ###### If you want to add you project here, please create a [pull request](https://github.com/GiovanniSM20/awesome-supabase/compare) for it
