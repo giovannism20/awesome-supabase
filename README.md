@@ -135,6 +135,7 @@ Supabase is an open source alternative to firebase helping in the process of dev
 - [LockBefore](https://app.lockbefore.com/) - Paste a public GitHub URL to see leaked keys, a service-role key in client code, and Supabase RLS issues, with fix prompts. No install, no email.
 - [VibePreflight](https://github.com/dvqn-neyugn/vibepreflight) - Zero-dependency local CLI (`npx vibepreflight-cli scan .`), VS Code extension, and 100% client-side [browser scanner](https://vibepreflight-c5i.pages.dev/) for Supabase + Next.js apps: catches tables missing/disabling RLS across multi-file migrations, `USING (true)` policies, `GRANT ALL TO anon`, unpinned `SECURITY DEFINER` functions, `NEXT_PUBLIC_` secret leaks, and wildcard CORS (MIT core).
 - [Mailtrap](https://docs.mailtrap.io/integrations/guides/supabase/transactional-emails) - Email API and SMTP for transactional and bulk email. A native integration fills in custom SMTP for Supabase Auth emails (confirmations, magic links, password resets), so you're no longer on Supabase's default email rate limit.
+- [TruKit](https://github.com/Robert-Long52/swiftui-supabase-starter-kit) - Paid SwiftUI starter kit for iOS with Supabase Auth, Row Level Security, Edge Functions and a real-time map; the linked repository is the product page.
 
 
 ###### If you want to add you project here, please create a [pull request](https://github.com/GiovanniSM20/awesome-supabase/compare) for it
