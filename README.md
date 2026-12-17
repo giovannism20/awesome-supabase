@@ -137,6 +137,7 @@ Supabase is an open source alternative to firebase helping in the process of dev
 - [Mailtrap](https://docs.mailtrap.io/integrations/guides/supabase/transactional-emails) - Email API and SMTP for transactional and bulk email. A native integration fills in custom SMTP for Supabase Auth emails (confirmations, magic links, password resets), so you're no longer on Supabase's default email rate limit.
 - [TruKit](https://github.com/Robert-Long52/swiftui-supabase-starter-kit) - Paid SwiftUI starter kit for iOS with Supabase Auth, Row Level Security, Edge Functions and a real-time map; the linked repository is the product page.
 - [PatchLabs free RLS check](https://patchlabs.dev/tools/rls-check) - Paste a public GitHub repo; it reads `supabase/migrations` as text, with no sign-up and nothing sent to your project, and lists which tables the anon key or any signed-in user can read, plus 13 policy patterns behind most leaks (each linked to a fix). It also reads a payments webhook in `supabase/functions` and flags tables where a user can set their own paid status. Open-source CLI and GitHub Action: [patchlabs-cli](https://github.com/manra399/patchlabs-cli).
+- [SupaLens](https://supalens.qthink.ai) - Simulates Supabase RLS policies in your browser to check whether one user can read or change another user's rows.
 
 
 ###### If you want to add you project here, please create a [pull request](https://github.com/GiovanniSM20/awesome-supabase/compare) for it
