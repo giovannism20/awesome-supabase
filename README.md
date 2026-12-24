@@ -80,6 +80,7 @@ Supabase is an open source alternative to firebase helping in the process of dev
 - [Supabase legacy anon and service_role keys retirement: safe migration](https://getshipready.github.io/guides/supabase-legacy-api-keys-migration.html) - How to tell whether an app still uses the eyJ legacy keys, the swap to publishable/secret keys, and the mistake that puts the secret key in the frontend bundle.
 - [Edge function returns 401 "Invalid JWT" after switching to the new API keys](https://getshipready.github.io/guides/supabase-edge-function-invalid-jwt-new-keys.html) - Why edge functions reject sb_publishable/sb_secret keys and the fix that doesn't make the function public.
 - [Self-hosted Supabase architecture diagram](https://app.iceshore.ai/en/design/d97716afd581f0a0cc7.69639491/) - Unofficial interactive map of the services in the self-hosted `docker/docker-compose.yml`, with use cases such as subscribing to table changes.
+- [Supabase free tier: 500MB database and the 1-week inactivity pause (Chinese)](https://vpslu.com/yangmao/supabase-free-tier.html) - Chinese overview of the Supabase Free plan as documented on 2026-12-24: 500 MB database, 5 GB egress, 1 GB storage, 2 active projects, and the automatic pause of free projects with too little database activity within 7 days (restorable within 1 year).
 
 ## Tools and Extensions
 - [GuardLayer](https://www.guardlayer.io) - Free static security scanner for Next.js + Supabase apps; flags exposed keys, missing/disabled RLS, over-permissive policies, and unprotected routes on every push, with the exact fix.
