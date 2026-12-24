@@ -143,6 +143,6 @@ Supabase is an open source alternative to firebase helping in the process of dev
 - [Supabase RLS Semgrep rules](https://github.com/kasparovabi/semgrep-rules/blob/main/rules/sql/supabase-rls.yaml) - Three Semgrep rules for SQL migrations: permissive `USING (true)` or `WITH CHECK (true)` policies that apply to `anon` or `PUBLIC`, and `DISABLE ROW LEVEL SECURITY`. Regex based, with tests and a [short guide](https://github.com/kasparovabi/semgrep-rules#supabase-and-postgres-row-level-security); tables where RLS was never enabled are not caught (MIT).
 - [pgfence](https://github.com/flvmnt/pgfence) - CLI and GitHub Action that reads `supabase/migrations` without a database and reports the lock each statement takes, what it blocks, and a safer rewrite (MIT).
 - [Caelo](https://github.com/irthlabs/caelo) - Checks SQL migrations for tables without row-level security and flags service role keys in application files.
-
+- [ScanYourSite](https://scanyoursite.app/en/for/supabase) - Free outside-in check of a deployed app that flags a Supabase `service_role` or secret key shipped in its public JavaScript (the anon/publishable key is reported as expected, not as a leak), along with security headers, TLS and other launch basics; no signup. Counting the rows each table returns to the public key is a paid check that runs only after you verify you own the domain, and row contents are never read.
 
 ###### If you want to add you project here, please create a [pull request](https://github.com/GiovanniSM20/awesome-supabase/compare) for it
