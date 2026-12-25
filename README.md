@@ -145,4 +145,5 @@ Supabase is an open source alternative to firebase helping in the process of dev
 - [Caelo](https://github.com/irthlabs/caelo) - Checks SQL migrations for tables without row-level security and flags service role keys in application files.
 - [ScanYourSite](https://scanyoursite.app/en/for/supabase) - Free outside-in check of a deployed app that flags a Supabase `service_role` or secret key shipped in its public JavaScript (the anon/publishable key is reported as expected, not as a leak), along with security headers, TLS and other launch basics; no signup. Counting the rows each table returns to the public key is a paid check that runs only after you verify you own the domain, and row contents are never read.
 
+- [PaidCheck Stripe Restricted Key Checker](https://paidcheck.app/tools/stripe-restricted-key-checker) - Free, stateless read-only checker that verifies whether a Stripe `rk_` restricted key has the permissions needed to audit billing and subscription sync for Supabase apps.
 ###### If you want to add you project here, please create a [pull request](https://github.com/GiovanniSM20/awesome-supabase/compare) for it
